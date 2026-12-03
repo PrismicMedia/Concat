@@ -172,7 +172,10 @@ fn github_message(value: &serde_json::Value) -> String {
 
 /// Asks GitHub for the releases; see [`releases_from_json`].
 pub fn fetch_releases() -> Result<Vec<Release>, String> {
-    releases_from_json(&get_text(RELEASES_URL)?)
+    // CaPrism: upstream's releases are Concat, not CaPrism; installing one would replace this build.
+    // New CaPrism builds come from apps.prismic.cc. RELEASES_URL stays for the tests.
+    let _ = RELEASES_URL;
+    Ok(Vec::new())
 }
 
 /// Where this build sits among the releases.
