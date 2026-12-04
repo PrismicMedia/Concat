@@ -17,9 +17,9 @@ platform: linux
 version: ${VERSION}
 section: video
 priority: optional
-maintainer: Concat contributors <jub0trd@gmail.com>
-vendor: Concat contributors
-homepage: https://github.com/jub0t/Concat
+maintainer: Prismic Media <sales@prismic.media>
+vendor: Prismic Media (CaPrism, a fork of Concat)
+homepage: https://github.com/PrismicMedia/Concat
 license: AGPL-3.0-or-later
 description: |
   Free and open source video editor.
